@@ -2,9 +2,7 @@
 <br><br>
 
 # Description
-**Nemo's Creatures** adds some new mobs to Minecraft! <br>
-Some of them are biome-specific variants of existing mobs.
-Expect even more creatures to be added in the future!
+**Nemo’s Creatures** adds new mobs to Minecraft — both biome-specific variants and entirely new ones!
 <br><br>
 
 # Downloads
