@@ -30,8 +30,18 @@
 ## Crimson Skeleton
 ![Crimson Skeleton](https://github.com/NemoNotFound/NemoNotFound/blob/master/resources/minecraft_projects/galleries/nemos_creatures/crimson_skeleton.png?raw=true)
 
+### Details
+**Spawns in:** Crimson Forest <br>
+**Drops:** Arrows, bones & crimson fungus <br>
+**Attack:** Shoots flame arrows
+
 ## Frozen Skeleton
 ![Frozen Skeleton](https://github.com/NemoNotFound/NemoNotFound/blob/master/resources/minecraft_projects/galleries/nemos_creatures/frozen_skeleton.png?raw=true)
+
+### Details
+**Spawns in:** Icy biomes <br>
+**Drops:** Arrows, bones & tipped arrows (slowness) <br>
+**Attack:** Shoots slowness arrows
 
 ## Scorched Skeleton
 
@@ -40,14 +50,30 @@
 ## Venomous Skeleton
 
 ## Warped Skeleton
+![Warped Skeleton](https://github.com/NemoNotFound/NemoNotFound/blob/master/resources/minecraft_projects/galleries/nemos_creatures/warped_skeleton.png?raw=true)
+
+### Details
+**Spawns in:** Warped Forest <br>
+**Drops:** Arrows, bones & warped fungus <br>
+**Attack:** Arrows warp toward you, making them harder to dodge
 <br>
 
 # Spiders
 ## Frozen Spider
 ![Frozen Spider](https://github.com/NemoNotFound/NemoNotFound/blob/master/resources/minecraft_projects/galleries/nemos_creatures/frozen_spider.png?raw=true)
 
+### Details
+**Spawns in:** Icy biomes <br>
+**Drops:** Strings & spider eyes <br>
+**Attack:** Inflicts slowness effect on you
+
 ## Ice Spider
 ![Ice Spider](https://github.com/NemoNotFound/NemoNotFound/blob/master/resources/minecraft_projects/galleries/nemos_creatures/ice_spider.png?raw=true)
+
+### Details
+**Spawns in:** Icy biomes <br>
+**Drops:** Strings & spider eyes <br>
+**Attack:** Inflicts slowness effect on you
 
 ## Sand Spider
 
@@ -61,6 +87,10 @@
 # Zombies
 ## Frozen Zombie
 ![Frozen Zombie](https://github.com/NemoNotFound/NemoNotFound/blob/master/resources/minecraft_projects/galleries/nemos_creatures/frozen_zombie.png?raw=true)
+### Details
+**Spawns in:** Icy biomes <br>
+**Drops:** Rotten flesh, iron ingot, carrot & potato <br>
+**Attack:** Inflicts slowness effect on you
 
 ## Mummy
 
